@@ -82,7 +82,7 @@ I build reliable cross-platform applications and scalable test automation framew
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="/hitarth-k/Wordle-iOS-Swift">Wordle-iOS-Swift</a></h3>
+      <h3><a href="https://github.com/hitarth-k/Wordle-iOS-Swift">Wordle-iOS-Swift</a></h3>
       <p>Solo Swift/iOS Wordle clone built in a few hours (originally a 2-week, 2-person Fanshawe College assignment).</p>
       <p><strong>Stack:</strong> Swift, UIKit, Storyboard, Xcode</p>
     </td>
