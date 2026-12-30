@@ -58,31 +58,31 @@ I build reliable cross-platform applications and scalable test automation framew
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/jobsonpvarghese/capstone-project-daily-finance-tracker">Daily Finance Tracker</a></strong></p>
+      <p><strong>💰 <a href="https://github.com/jobsonpvarghese/capstone-project-daily-finance-tracker">Daily Finance Tracker</a> ↗</strong></p>
       <p>Offline-first personal finance tracking app with SQLite storage, recurring entries, and monthly charts.</p>
       <p><strong>Stack:</strong> React Native, Expo, SQLite, Charts</p>
     </td>
     <td width="50%" valign="top">
-      <p><strong><a href="https://rhythm-app.vercel.app">Rhythm App</a></strong></p>
+      <p><strong>🎵 <a href="https://rhythm-app.vercel.app">Rhythm App</a> ↗</strong></p>
       <p>Offline-capable music list Progressive Web App (PWA) deployed on Vercel.</p>
       <p><strong>Live Demo:</strong> <a href="https://rhythm-app.vercel.app">rhythm-app.vercel.app</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/hitarth-k/WeatherMap-iOS-Swift">WeatherMap-iOS-Swift</a></strong></p>
+      <p><strong>🌦️ <a href="https://github.com/hitarth-k/WeatherMap-iOS-Swift">WeatherMap-iOS-Swift</a> ↗</strong></p>
       <p>Native iOS weather app with interactive MapKit pins, saved locations, and local persistence.</p>
       <p><strong>Stack:</strong> Swift, UIKit, MapKit, CoreLocation, Xcode</p>
     </td>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/hitarth-k/COVID-Tracker-Android">COVID-Tracker-Android</a></strong></p>
+      <p><strong>📊 <a href="https://github.com/hitarth-k/COVID-Tracker-Android">COVID-Tracker-Android</a> ↗</strong></p>
       <p>Android application for tracking COVID-19 data.</p>
       <p><strong>Stack:</strong> Kotlin, Gradle, Android Studio</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/hitarth-k/Wordle-iOS-Swift">Wordle-iOS-Swift</a></strong></p>
+      <p><strong>🟩 <a href="https://github.com/hitarth-k/Wordle-iOS-Swift">Wordle-iOS-Swift</a> ↗</strong></p>
       <p>Solo Swift/iOS Wordle clone built in a few hours (originally a 2-week, 2-person Fanshawe College assignment).</p>
       <p><strong>Stack:</strong> Swift, UIKit, Storyboard, Xcode</p>
     </td>
