@@ -70,14 +70,22 @@ I build reliable cross-platform applications and scalable test automation framew
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/hitarth-k/Project2">Project2</a></h3>
-      <p>Native iOS application built with Swift and Xcode.</p>
-      <p><strong>Stack:</strong> Swift, Xcode</p>
+      <h3><a href="https://github.com/hitarth-k/WeatherMap-iOS-Swift">WeatherMap-iOS-Swift</a></h3>
+      <p>Native iOS weather app with interactive MapKit pins, saved locations, and local persistence.</p>
+      <p><strong>Stack:</strong> Swift, UIKit, MapKit, CoreLocation, Xcode</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/hitarth-k/covidTracker">covidTracker</a></h3>
+      <h3><a href="https://github.com/hitarth-k/COVID-Tracker-Android">COVID-Tracker-Android</a></h3>
       <p>Android application for tracking COVID-19 data.</p>
       <p><strong>Stack:</strong> Kotlin, Gradle, Android Studio</p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="/hitarth-k/Wordle-iOS-Swift">Wordle-iOS-Swift</a></h3>
+      <p>Solo Swift/iOS Wordle clone built in a few hours (originally a 2-week, 2-person Fanshawe College assignment).</p>
+      <p><strong>Stack:</strong> Swift, UIKit, Storyboard, Xcode</p>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
